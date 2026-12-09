@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xyrus Bautista | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">XYRUS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+
+            <div class="image-carrousel-slide active"
+                 style="background-image: url('images/carousel-github.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('images/carousel-tech-stack.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('images/carousel-code-build.jpg')">
+            </div>
+
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+            <div class="hero-profile-strip" aria-hidden="true">
+                <span class="profile-mark">XB</span>
+                <span class="profile-heading">
+                    CREATOR PROFILE
+                    <small>WEB / GAME DEVELOPMENT</small>
+                </span>
+                <span class="profile-status"><i></i> PORTFOLIO / 2026</span>
+            </div>
+
+            <h3>Hello, I'm</h3>
+            <h1>Xyrus Bautista</h1>
+            <h2>Frontend Developer &amp; Unity Creator</h2>
+
+            <p>
+            I build clean, responsive, and interactive digital experiences.
+            My work blends frontend development, UI/UX design in Figma,
+            Python, and Unity game creation to turn ideas into usable,
+            engaging products.
+            </p>
+
+            <div class="image-carrousel-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="image-carrousel-image">
+            <img src="./images/Xyrus.jpg" alt="Xyrus Bautista profile portrait">
+        </div>
+
+        <button class="image-carrousel-prev" id="previousImage"
+                aria-label="Previous slide">&#10094;</button>
+
+        <button class="image-carrousel-next" id="nextImage"
+                aria-label="Next slide">&#10095;</button>
+
+        <div class="image-carrousel-dots">
+
+            <button class="image-carrousel-dot active" data-slide="0"
+                    aria-label="Slide 1"></button>
+
+            <button class="image-carrousel-dot" data-slide="1"
+                    aria-label="Slide 2"></button>
+
+            <button class="image-carrousel-dot" data-slide="2"
+                    aria-label="Slide 3"></button>
+
+        </div>
+
+    </section>
+
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="description">
+            Technologies and skills I am learning and developing.
+        </p>
+
+        <div class="skills-container">
+
+            <button class="skill-card" type="button" data-level="65" aria-pressed="false">
+                <span>🎮</span>
+                <h3>Unity</h3>
+                <p>3D Scenes &amp; Interactive Games</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">65 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+            <button class="skill-card" type="button" data-level="75" aria-pressed="false">
+                <span>🐍</span>
+                <h3>Python</h3>
+                <p>Programming &amp; Scripting</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">75 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+            <button class="skill-card" type="button" data-level="70" aria-pressed="false">
+                <span>🎨</span>
+                <h3>CSS</h3>
+                <p>Web Styling &amp; Responsive Design</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">70 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+            <button class="skill-card" type="button" data-level="60" aria-pressed="false">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites &amp; Functionality</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">60 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+            <button class="skill-card" type="button" data-level="72" aria-pressed="false">
+                <span>🎨</span>
+                <h3>Figma</h3>
+                <p>UI/UX Design &amp; Prototyping</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">72 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+            <button class="skill-card" type="button" data-level="55" aria-pressed="false">
+                <span>🌐</span>
+                <h3>HTML</h3>
+                <p>Semantic Web Structure</p>
+                <span class="skill-level" aria-live="polite">
+                    <span class="skill-percent">55 / 100</span>
+                    <span class="skill-bar"><span></span></span>
+                </span>
+            </button>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="description">
+            A selection of frontend and Unity projects focused on useful
+            interactions and playful 3D experiences.
+        </p>
+
+        <div class="projects-container">
+
+            <article class="project-card">
+                <div class="project-visual project-visual-todo" aria-label="Todo-list app preview">
+                    <div class="todo-window">
+                        <aside class="todo-sidebar">
+                            <span class="todo-brand"><i></i> daymark</span>
+                            <span class="todo-nav selected"><b>⌂</b> Home <small>3</small></span>
+                            <span class="todo-nav"><b>◷</b> Today <small>5</small></span>
+                            <span class="todo-nav"><b>▣</b> Upcoming</span>
+                            <span class="todo-nav"><b>⚙</b> Settings</span>
+                            <span class="todo-account">
+                                <b>XB</b>
+                                <span>Xyrus<small>Personal space</small></span>
+                            </span>
+                        </aside>
+                        <div class="todo-main">
+                            <div class="todo-main-top">
+                                <span>TODAY'S FOCUS</span>
+                                <span class="todo-more">•••</span>
+                            </div>
+                            <div class="todo-main-heading">
+                                <h4>My day</h4>
+                                <span class="todo-add">+ Add task</span>
+                            </div>
+                            <div class="todo-progress">
+                                <span>1 of 3 completed</span>
+                                <span>33%</span>
+                                <i><b></b></i>
+                            </div>
+                            <div class="todo-list">
+                                <span class="todo-item done">
+                                    <i>✓</i><span>Make the bed<small>Home · 8:00 AM</small></span>
+                                </span>
+                                <span class="todo-item">
+                                    <i></i><span>Water the plants<small>Home · 9:30 AM</small></span>
+                                </span>
+                                <span class="todo-item">
+                                    <i></i><span>Work on my project<small>Personal · 2:00 PM</small></span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Todo-List Figma Prototype</h3>
+                    <p>
+                        A clean mobile task manager prototype designed in
+                        Figma, with clear task states and an intuitive
+                        add-and-complete flow.
+                    </p>
+                    <span>Figma • UI/UX • Mobile Prototype</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-visual project-visual-unity" aria-label="Unity scene preview with a stick-model character">
+                    <div class="unity-editor">
+                        <div class="unity-menubar">
+                            <b>UNITY</b>
+                            <span>File</span><span>Edit</span><span>Assets</span>
+                            <span>GameObject</span><span>Component</span><span>Window</span><span>Help</span>
+                        </div>
+                        <div class="unity-toolbar">
+                            <span class="unity-tab active">Scene</span>
+                            <span class="unity-tab">Game</span>
+                            <span class="unity-play-controls">◀　■　▶</span>
+                            <span class="unity-toolbar-tools">2D　 Gizmos</span>
+                        </div>
+                        <div class="unity-workspace">
+                            <aside class="unity-hierarchy">
+                                <span class="unity-pane-title">Hierarchy <b>+</b></span>
+                                <span class="unity-tree-item scene">▾ SampleScene</span>
+                                <span class="unity-tree-item indent">▣ Main Camera</span>
+                                <span class="unity-tree-item indent">☼ Directional Light</span>
+                                <span class="unity-tree-item indent selected">◇ Stickman</span>
+                            </aside>
+                            <div class="unity-scene">
+                                <div class="unity-grid"></div>
+                                <div class="unity-axis-x"></div>
+                                <div class="unity-axis-z"></div>
+                                <div class="unity-gizmo"><span>Y</span><i></i><b>X</b></div>
+                                <div class="unity-selection"></div>
+                                <div class="stick-figure">
+                                    <span class="stick-head"></span>
+                                    <span class="stick-body"></span>
+                                    <span class="stick-arm left"></span>
+                                    <span class="stick-arm right"></span>
+                                    <span class="stick-leg left"></span>
+                                    <span class="stick-leg right"></span>
+                                </div>
+                            </div>
+                            <aside class="unity-inspector">
+                                <span class="unity-pane-title">Inspector</span>
+                                <b>◇ Stickman</b>
+                                <small>Tag: Player</small>
+                                <span class="unity-component">Transform</span>
+                                <small>Position　0　0　0</small>
+                                <span class="unity-component">Character Controller</span>
+                            </aside>
+                        </div>
+                        <div class="unity-project">
+                            <div class="unity-project-tabs"><b>Project</b><span>Console</span><span>⌕ Search Assets</span></div>
+                            <div class="unity-assets">
+                                <span>▰ Assets</span><span>▱ Scenes</span><span>▱ Materials</span><span>▱ Scripts</span>
+                            </div>
+                        </div>
+                        <div class="unity-status">
+                            <span>● Ready</span><span>SampleScene</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Unity 3D Stick-Model Game</h3>
+                    <p>
+                        An interactive Unity prototype featuring a stylized
+                        3D stick character, movement, environment interaction,
+                        and simple action mechanics.
+                    </p>
+                    <span>Unity • C# • 3D Interaction</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="description">
+            Have a question or opportunity? Let's connect!
+        </p>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <h3>XYRUS<span>.</span></h3>
+
+        <p>
+            © 2026 Xyrus Bautista.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
